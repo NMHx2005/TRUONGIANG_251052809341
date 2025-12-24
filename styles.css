@@ -1,0 +1,1505 @@
+/* ============================================
+   ANT DESIGN INSPIRED STYLES
+   ============================================ */
+
+/* Reset và cấu hình cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    min-width: 320px;
+}
+
+:root {
+    /* Ant Design Color Palette */
+    --ant-primary: #1890ff;
+    --ant-primary-hover: #40a9ff;
+    --ant-primary-active: #096dd9;
+    --ant-success: #52c41a;
+    --ant-warning: #faad14;
+    --ant-error: #ff4d4f;
+    --ant-info: #1890ff;
+    
+    /* Ant Design Neutral Colors */
+    --ant-text-primary: rgba(0, 0, 0, 0.85);
+    --ant-text-secondary: rgba(0, 0, 0, 0.65);
+    --ant-text-tertiary: rgba(0, 0, 0, 0.45);
+    --ant-text-disabled: rgba(0, 0, 0, 0.25);
+    
+    /* Background Colors */
+    --ant-bg-base: #ffffff;
+    --ant-bg-container: #fafafa;
+    --ant-bg-elevated: #ffffff;
+    --ant-bg-layout: #f0f2f5;
+    
+    /* Border Colors */
+    --ant-border-color: #d9d9d9;
+    --ant-border-color-split: #f0f0f0;
+    
+    /* Spacing (8px base unit - Ant Design standard) */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+    
+    /* Border Radius (Ant Design standard) */
+    --radius-sm: 2px;
+    --radius-md: 4px;
+    --radius-lg: 8px;
+    
+    /* Shadows (Ant Design style) */
+    --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.15);
+    --shadow-2: 0 4px 12px rgba(0, 0, 0, 0.15);
+    --shadow-3: 0 6px 16px rgba(0, 0, 0, 0.12);
+    
+    /* Typography */
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-size-base: 14px;
+    --line-height-base: 1.5715;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--ant-text-primary);
+    background-color: var(--ant-bg-layout);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    width: 100%;
+    position: relative;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+    width: 100%;
+    position: relative;
+}
+
+/* ============================================
+   HEADER - Ant Design Style
+   ============================================ */
+header {
+    background: linear-gradient(135deg, var(--ant-primary) 0%, var(--ant-primary-active) 100%);
+    color: white;
+    padding: var(--spacing-xxl) 0;
+    text-align: center;
+    box-shadow: var(--shadow-2);
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+    opacity: 0.3;
+}
+
+header .container {
+    position: relative;
+    z-index: 1;
+}
+
+header h1 {
+    font-size: clamp(20px, 4vw, 32px);
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+    letter-spacing: -0.5px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+header h1 i {
+    margin-right: var(--spacing-sm);
+    opacity: 0.95;
+}
+
+.subtitle {
+    font-size: clamp(14px, 2vw, 16px);
+    opacity: 0.95;
+    font-weight: 400;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.subtitle i {
+    margin-right: var(--spacing-xs);
+}
+
+/* ============================================
+   NAVIGATION - Ant Design Menu Style
+   ============================================ */
+nav {
+    background-color: var(--ant-bg-elevated);
+    border-bottom: 1px solid var(--ant-border-color-split);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-md) 0;
+}
+
+nav a {
+    color: var(--ant-text-primary);
+    text-decoration: none;
+    font-weight: 500;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-md);
+    transition: all 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    font-size: 14px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+nav a:hover {
+    background-color: var(--ant-primary);
+    color: white;
+}
+
+nav a i {
+    font-size: 14px;
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+main {
+    padding: var(--spacing-xxl) 0;
+}
+
+section {
+    margin-bottom: var(--spacing-xxl);
+}
+
+h2 {
+    font-size: clamp(20px, 3vw, 24px);
+    font-weight: 600;
+    color: var(--ant-text-primary);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--ant-border-color-split);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+h2 i {
+    color: var(--ant-primary);
+    font-size: 22px;
+}
+
+h3 {
+    font-size: clamp(18px, 2.5vw, 20px);
+    font-weight: 600;
+    color: var(--ant-text-primary);
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    flex-wrap: wrap;
+}
+
+h3 i {
+    color: var(--ant-primary);
+    font-size: 18px;
+}
+
+h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ant-text-primary);
+    margin-top: var(--spacing-lg);
+    margin-bottom: var(--spacing-sm);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+h4 i {
+    color: var(--ant-primary);
+    font-size: 14px;
+}
+
+/* ============================================
+   INTRO SECTION - Ant Design Card Style
+   ============================================ */
+.intro-section {
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: var(--spacing-xxl);
+}
+
+.intro-section .container {
+    background-color: var(--ant-bg-elevated);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-1);
+    border: 1px solid var(--ant-border-color-split);
+}
+
+.intro-section p {
+    color: var(--ant-text-secondary);
+    margin-bottom: var(--spacing-lg);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.info-box {
+    background: #e6f7ff;
+    border: 1px solid #91d5ff;
+    border-left: 4px solid var(--ant-primary);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-lg) 0;
+    border-radius: var(--radius-md);
+}
+
+.info-box strong {
+    color: var(--ant-text-primary);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-bottom: var(--spacing-sm);
+}
+
+.info-box ul {
+    margin-left: var(--spacing-lg);
+    margin-top: var(--spacing-sm);
+}
+
+.info-box li {
+    margin: var(--spacing-sm) 0;
+    color: var(--ant-text-secondary);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+}
+
+.info-box li i {
+    color: var(--ant-primary);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   CONTENT SECTIONS
+   ============================================ */
+.content-section {
+    padding: var(--spacing-xl) 0;
+}
+
+/* ============================================
+   LICENSE BADGES - Ant Design Badge/Card Style
+   ============================================ */
+.license-badge {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-xl);
+    box-shadow: var(--shadow-1);
+    border: 1px solid var(--ant-border-color-split);
+    background-color: var(--ant-bg-elevated);
+}
+
+.cc-by-badge {
+    background: linear-gradient(135deg, #e6f7ff 0%, #bae7ff 100%);
+    border-color: #91d5ff;
+}
+
+.cc-by-nc-nd-badge {
+    background: linear-gradient(135deg, #f9f0ff 0%, #efdbff 100%);
+    border-color: #d3adf7;
+}
+
+.license-icon {
+    flex-shrink: 0;
+    color: var(--ant-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: var(--radius-md);
+}
+
+.license-info h3 {
+    margin: 0 0 var(--spacing-xs) 0;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.license-info p {
+    margin: var(--spacing-xs) 0;
+    color: var(--ant-text-secondary);
+}
+
+.license-desc {
+    font-size: 14px;
+    color: var(--ant-text-tertiary);
+    font-style: normal;
+    line-height: 1.6;
+}
+
+/* ============================================
+   LESSONS - Ant Design Card Style
+   ============================================ */
+.lesson {
+    background-color: var(--ant-bg-elevated);
+    padding: var(--spacing-xl);
+    margin: var(--spacing-xl) 0;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-1);
+    border: 1px solid var(--ant-border-color-split);
+    transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.lesson:hover {
+    box-shadow: var(--shadow-2);
+    border-color: var(--ant-primary);
+}
+
+.lesson p {
+    margin: var(--spacing-md) 0;
+    color: var(--ant-text-secondary);
+    text-align: justify;
+    line-height: 1.8;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.lesson ul, .lesson ol {
+    margin: var(--spacing-md) 0;
+    margin-left: var(--spacing-xl);
+    color: var(--ant-text-secondary);
+}
+
+.lesson li {
+    margin: var(--spacing-sm) 0;
+    line-height: 1.8;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+}
+
+.lesson li i {
+    color: var(--ant-primary);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   CODE EXAMPLES - Ant Design Code Block Style
+   ============================================ */
+.code-example {
+    background-color: #1f1f1f;
+    color: #d4d4d4;
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    margin: var(--spacing-lg) 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    box-shadow: var(--shadow-1);
+    border: 1px solid #3a3a3a;
+    width: 100%;
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+}
+
+.code-example h4 {
+    color: #a0a0a0;
+    margin-bottom: var(--spacing-md);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.code-example h4 i {
+    color: #a0a0a0;
+}
+
+.code-example pre {
+    margin: 0;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.code-example code {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+code {
+    background-color: #f5f5f5;
+    color: #e91e63;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 13px;
+    border: 1px solid var(--ant-border-color-split);
+}
+
+/* ============================================
+   TABLES - Ant Design Table Style
+   ============================================ */
+.table-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: var(--spacing-lg) 0;
+    box-shadow: var(--shadow-1);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--ant-border-color-split);
+    -webkit-overflow-scrolling: touch;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+    width: 100%;
+    max-width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--ant-bg-elevated);
+}
+
+thead {
+    background-color: var(--ant-primary);
+}
+
+th {
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 600;
+    color: white;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--ant-border-color-split);
+    color: var(--ant-text-secondary);
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #fafafa;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ============================================
+   EXERCISE BOX - Ant Design Alert Style
+   ============================================ */
+.exercise-box {
+    background: #fffbe6;
+    border: 1px solid #ffe58f;
+    border-left: 4px solid var(--ant-warning);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    margin: var(--spacing-lg) 0;
+}
+
+.exercise-box p {
+    margin-bottom: var(--spacing-sm);
+    color: var(--ant-text-primary);
+}
+
+.exercise-box ol {
+    margin-top: var(--spacing-md);
+}
+
+.exercise-box li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+    margin: var(--spacing-sm) 0;
+}
+
+.exercise-box li i {
+    color: var(--ant-warning);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   METHODS LIST
+   ============================================ */
+.methods-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    margin: var(--spacing-lg) 0;
+}
+
+.method-item {
+    background-color: var(--ant-bg-container);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--ant-border-color-split);
+    border-left: 4px solid var(--ant-primary);
+    transition: all 0.2s;
+}
+
+.method-item:hover {
+    border-color: var(--ant-primary);
+    box-shadow: var(--shadow-1);
+}
+
+.method-item h4 {
+    color: var(--ant-primary);
+    margin-top: 0;
+    margin-bottom: var(--spacing-sm);
+}
+
+.method-item p {
+    color: var(--ant-text-secondary);
+    margin: var(--spacing-sm) 0;
+}
+
+.method-item pre {
+    background-color: #1f1f1f;
+    color: #d4d4d4;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-sm);
+    overflow-x: auto;
+    margin-top: var(--spacing-sm);
+}
+
+/* ============================================
+   BOX MODEL DIAGRAM
+   ============================================ */
+.box-model-diagram {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin: var(--spacing-lg) 0;
+}
+
+.box-model-item {
+    background: #e6f7ff;
+    border: 1px solid #91d5ff;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--ant-primary);
+    font-weight: 500;
+    color: var(--ant-text-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.box-model-item i {
+    color: var(--ant-primary);
+    flex-shrink: 0;
+}
+
+/* ============================================
+   ATTRIBUTION BOXES - Ant Design Alert Success Style
+   ============================================ */
+.attribution-box {
+    background: #f6ffed;
+    border: 1px solid #b7eb8f;
+    border-left: 4px solid var(--ant-success);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    margin: var(--spacing-xl) 0;
+    box-shadow: var(--shadow-1);
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.attribution-box h4 {
+    color: var(--ant-success);
+    margin-top: 0;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.attribution-box h4 i {
+    color: var(--ant-success);
+}
+
+.attribution-box p {
+    color: var(--ant-text-secondary);
+    margin: var(--spacing-md) 0;
+}
+
+.attribution-box ul {
+    margin: var(--spacing-md) 0;
+    margin-left: var(--spacing-xl);
+    color: var(--ant-text-secondary);
+}
+
+.attribution-box li {
+    margin: var(--spacing-sm) 0;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+}
+
+.attribution-box li i {
+    color: var(--ant-success);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.attribution-box a {
+    color: var(--ant-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+    word-break: break-all;
+    overflow-wrap: break-word;
+}
+
+.attribution-box a:hover {
+    color: var(--ant-primary-hover);
+    text-decoration: underline;
+}
+
+.attribution-box strong {
+    color: var(--ant-text-primary);
+}
+
+/* ============================================
+   RESOURCES SECTION
+   ============================================ */
+.resources-section {
+    background-color: var(--ant-bg-container);
+    padding: var(--spacing-xxl) 0;
+    border-radius: var(--radius-lg);
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+    width: 100%;
+}
+
+.resource-card {
+    background-color: var(--ant-bg-elevated);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-1);
+    transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    border: 1px solid var(--ant-border-color-split);
+    border-top: 4px solid var(--ant-primary);
+    display: flex;
+    flex-direction: column;
+}
+
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2);
+    border-color: var(--ant-primary);
+}
+
+.resource-icon {
+    color: var(--ant-primary);
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: #e6f7ff;
+    border-radius: var(--radius-md);
+}
+
+.resource-card h3 {
+    color: var(--ant-text-primary);
+    margin-top: 0;
+    margin-bottom: var(--spacing-md);
+    font-size: 18px;
+}
+
+.resource-card p {
+    margin: var(--spacing-xs) 0;
+    color: var(--ant-text-secondary);
+    font-size: 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+}
+
+.resource-card p i {
+    color: var(--ant-primary);
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   ANT DESIGN BUTTONS
+   ============================================ */
+.ant-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5715;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid var(--ant-border-color);
+    border-radius: var(--radius-md);
+    transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    text-decoration: none;
+    user-select: none;
+    touch-action: manipulation;
+}
+
+.ant-btn-primary {
+    background-color: var(--ant-primary);
+    border-color: var(--ant-primary);
+    color: white;
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.045);
+}
+
+.ant-btn-primary:hover {
+    background-color: var(--ant-primary-hover);
+    border-color: var(--ant-primary-hover);
+    color: white;
+    box-shadow: 0 4px 8px rgba(24, 144, 255, 0.2);
+}
+
+.ant-btn-primary:active {
+    background-color: var(--ant-primary-active);
+    border-color: var(--ant-primary-active);
+}
+
+.ant-btn-link {
+    background-color: transparent;
+    border-color: transparent;
+    color: var(--ant-primary);
+    box-shadow: none;
+    padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+.ant-btn-link:hover {
+    background-color: transparent;
+    border-color: transparent;
+    color: var(--ant-primary-hover);
+    text-decoration: underline;
+}
+
+.resource-card .ant-btn {
+    margin-top: var(--spacing-md);
+    align-self: flex-start;
+}
+
+/* ============================================
+   LICENSE SECTION
+   ============================================ */
+.license-section {
+    background-color: var(--ant-bg-container);
+    padding: var(--spacing-xxl) 0;
+    border-radius: var(--radius-lg);
+}
+
+.license-info-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+    width: 100%;
+}
+
+.license-detail {
+    background-color: var(--ant-bg-elevated);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-1);
+    border: 1px solid var(--ant-border-color-split);
+    border-top: 4px solid var(--ant-primary);
+}
+
+.license-detail h3 {
+    color: var(--ant-text-primary);
+    margin-top: 0;
+    margin-bottom: var(--spacing-md);
+}
+
+.license-detail ul {
+    margin: var(--spacing-md) 0;
+    margin-left: var(--spacing-xl);
+    color: var(--ant-text-secondary);
+}
+
+.license-detail li {
+    margin: var(--spacing-sm) 0;
+    line-height: 1.8;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+}
+
+.license-detail li i {
+    color: var(--ant-success);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.license-detail li i.fa-times-circle,
+.license-detail li i.fa-ban {
+    color: var(--ant-error);
+}
+
+.final-note {
+    background: #fffbe6;
+    border: 1px solid #ffe58f;
+    border-left: 4px solid var(--ant-warning);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    margin-top: var(--spacing-xl);
+    box-shadow: var(--shadow-1);
+}
+
+.final-note h3 {
+    color: var(--ant-warning);
+    margin-top: 0;
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.final-note h3 i {
+    color: var(--ant-warning);
+}
+
+.final-note p {
+    margin: var(--spacing-md) 0;
+    color: var(--ant-text-secondary);
+    text-align: justify;
+    line-height: 1.8;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+}
+
+.final-note p i {
+    color: var(--ant-warning);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background-color: #001529;
+    color: rgba(255, 255, 255, 0.85);
+    padding: var(--spacing-xl) 0;
+    text-align: center;
+    margin-top: var(--spacing-xxl);
+}
+
+footer p {
+    margin: var(--spacing-sm) 0;
+    font-size: 14px;
+}
+
+footer p i {
+    margin-right: var(--spacing-xs);
+    opacity: 0.8;
+}
+
+.footer-links {
+    margin-top: var(--spacing-md);
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 var(--spacing-sm);
+    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - Chuẩn chỉnh và mượt mà
+   ============================================ */
+
+/* Tablet và nhỏ hơn */
+@media (max-width: 992px) {
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+    
+    .resources-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+        gap: var(--spacing-md);
+    }
+    
+    .license-info-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .license-badge {
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile Landscape và Tablet Portrait */
+@media (max-width: 768px) {
+    header {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    header h1 {
+        font-size: clamp(18px, 5vw, 24px);
+        line-height: 1.3;
+    }
+    
+    .subtitle {
+        font-size: clamp(12px, 3vw, 14px);
+        padding: 0 var(--spacing-sm);
+    }
+    
+    nav {
+        position: sticky;
+        top: 0;
+    }
+    
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: var(--spacing-xs);
+        padding: var(--spacing-sm) 0;
+        justify-content: center;
+    }
+    
+    nav a {
+        display: inline-flex;
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: 12px;
+        white-space: nowrap;
+    }
+    
+    nav a i {
+        font-size: 12px;
+    }
+    
+    main {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    section {
+        margin-bottom: var(--spacing-xl);
+    }
+    
+    h2 {
+        font-size: clamp(18px, 4vw, 20px);
+        line-height: 1.4;
+    }
+    
+    h3 {
+        font-size: clamp(16px, 3.5vw, 18px);
+        line-height: 1.4;
+    }
+    
+    h4 {
+        font-size: clamp(14px, 3vw, 16px);
+    }
+    
+    .intro-section .container {
+        padding: var(--spacing-lg);
+    }
+    
+    .lesson {
+        padding: var(--spacing-lg);
+        margin: var(--spacing-lg) 0;
+    }
+    
+    .license-badge {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: var(--spacing-md);
+        gap: var(--spacing-md);
+    }
+    
+    .license-icon {
+        width: 56px;
+        height: 56px;
+    }
+    
+    .license-icon i {
+        font-size: 2rem !important;
+    }
+    
+    .license-info {
+        text-align: center;
+        width: 100%;
+    }
+    
+    .license-info h3 {
+        justify-content: center;
+    }
+    
+    .resources-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .resource-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .code-example {
+        font-size: 11px;
+        padding: var(--spacing-md);
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .code-example pre {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+    
+    .table-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+    }
+    
+    table {
+        font-size: 12px;
+        min-width: 600px;
+    }
+    
+    th, td {
+        padding: var(--spacing-sm) var(--spacing-xs);
+        white-space: nowrap;
+    }
+    
+    th:first-child,
+    td:first-child {
+        position: sticky;
+        left: 0;
+        background-color: var(--ant-primary);
+        z-index: 1;
+    }
+    
+    tbody tr:hover th:first-child,
+    tbody tr:hover td:first-child {
+        background-color: var(--ant-primary-hover);
+    }
+    
+    .attribution-box {
+        padding: var(--spacing-lg);
+    }
+    
+    .info-box {
+        padding: var(--spacing-md);
+    }
+    
+    .exercise-box {
+        padding: var(--spacing-md);
+    }
+    
+    .method-item {
+        padding: var(--spacing-md);
+    }
+    
+    .license-detail {
+        padding: var(--spacing-lg);
+    }
+    
+    .final-note {
+        padding: var(--spacing-lg);
+    }
+    
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+    header {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    header h1 {
+        font-size: clamp(16px, 6vw, 20px);
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .subtitle {
+        font-size: clamp(11px, 3.5vw, 13px);
+        padding: 0 var(--spacing-sm);
+    }
+    
+    nav ul {
+        gap: var(--spacing-xs);
+        padding: var(--spacing-xs) 0;
+    }
+    
+    nav a {
+        padding: var(--spacing-xs);
+        font-size: 11px;
+    }
+    
+    nav a span,
+    nav a i {
+        font-size: 11px;
+    }
+    
+    main {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .intro-section .container {
+        padding: var(--spacing-md);
+    }
+    
+    .lesson {
+        padding: var(--spacing-md);
+        margin: var(--spacing-md) 0;
+    }
+    
+    .lesson p {
+        font-size: 14px;
+        text-align: left;
+    }
+    
+    .code-example {
+        padding: var(--spacing-sm);
+        font-size: 10px;
+        border-radius: var(--radius-sm);
+    }
+    
+    .code-example pre {
+        font-size: 10px;
+    }
+    
+    .code-example h4 {
+        font-size: 10px;
+    }
+    
+    table {
+        font-size: 11px;
+        min-width: 500px;
+    }
+    
+    th, td {
+        padding: var(--spacing-xs);
+    }
+    
+    .license-badge {
+        padding: var(--spacing-sm);
+    }
+    
+    .license-icon {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .license-icon i {
+        font-size: 1.5rem !important;
+    }
+    
+    .resource-card {
+        padding: var(--spacing-md);
+    }
+    
+    .resource-icon {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .resource-icon i {
+        font-size: 1.5rem !important;
+    }
+    
+    .attribution-box,
+    .info-box,
+    .exercise-box,
+    .method-item,
+    .license-detail,
+    .final-note {
+        padding: var(--spacing-md);
+    }
+    
+    .ant-btn {
+        padding: var(--spacing-xs) var(--spacing-md);
+        font-size: 13px;
+    }
+    
+    footer {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    footer p {
+        font-size: 12px;
+        padding: 0 var(--spacing-sm);
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+    header h1 {
+        font-size: 14px;
+    }
+    
+    .subtitle {
+        font-size: 11px;
+    }
+    
+    nav a {
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+    
+    .container {
+        padding: 0 var(--spacing-xs);
+    }
+    
+    h2 {
+        font-size: 16px;
+    }
+    
+    h3 {
+        font-size: 15px;
+    }
+    
+    .lesson {
+        padding: var(--spacing-sm);
+    }
+    
+    .code-example {
+        font-size: 9px;
+    }
+}
+
+/* Large Screens - Tối ưu cho màn hình lớn */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+    
+    .resources-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Print Styles */
+@media print {
+    nav {
+        display: none;
+    }
+    
+    header {
+        background: white;
+        color: black;
+        box-shadow: none;
+    }
+    
+    .code-example {
+        background: #f5f5f5;
+        color: black;
+        border: 1px solid #ddd;
+    }
+    
+    .lesson {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+
+/* Smooth Scrolling và Performance */
+@media (prefers-reduced-motion: no-preference) {
+    * {
+        scroll-behavior: smooth;
+    }
+    
+    .lesson,
+    .resource-card,
+    .license-badge,
+    .ant-btn {
+        will-change: transform;
+    }
+}
+
+/* Accessibility - Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Fix cho iOS Safari */
+@supports (-webkit-touch-callout: none) {
+    body {
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    nav a,
+    .ant-btn {
+        -webkit-tap-highlight-color: rgba(24, 144, 255, 0.2);
+    }
+}
+
+/* Fix cho horizontal scroll và overflow */
+@media (max-width: 768px) {
+    * {
+        max-width: 100%;
+    }
+    
+    img,
+    video,
+    iframe,
+    embed,
+    object {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    pre,
+    code {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        white-space: pre-wrap;
+    }
+    
+    .code-example pre {
+        white-space: pre;
+        overflow-x: auto;
+    }
+    
+    /* Đảm bảo không có element nào vượt quá container */
+    .container,
+    section,
+    article,
+    .lesson,
+    .resource-card,
+    .license-badge,
+    .attribution-box {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    /* Fix cho long URLs */
+    a {
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    /* Fix cho text overflow */
+    p, li, td, th {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+}
+
+/* Smooth transitions cho tất cả interactive elements */
+a,
+button,
+.ant-btn,
+nav a,
+.resource-card,
+.lesson,
+.license-badge {
+    transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+}
+
+/* Performance optimization */
+.lesson:hover,
+.resource-card:hover,
+.license-badge:hover {
+    will-change: transform, box-shadow;
+}
+
+/* Clear will-change sau khi không cần */
+.lesson:not(:hover),
+.resource-card:not(:hover),
+.license-badge:not(:hover) {
+    will-change: auto;
+}

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tài nguyên giáo dục mở về Hướng dẫn học HTML và CSS cơ bản">
+    <title>Tài nguyên OER: Học HTML và CSS Cơ bản</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-book-open"></i> Tài nguyên OER: Hướng dẫn học HTML và CSS Cơ bản</h1>
+            <p class="subtitle"><i class="fas fa-graduation-cap"></i> Tài nguyên giáo dục mở - Open Educational Resources</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#intro"><i class="fas fa-info-circle"></i> Giới thiệu</a></li>
+                <li><a href="#part1"><i class="fas fa-file-alt"></i> Phần 1: CC BY</a></li>
+                <li><a href="#part2"><i class="fas fa-lock"></i> Phần 2: CC BY-NC-ND</a></li>
+                <li><a href="#resources"><i class="fas fa-folder-open"></i> Nguồn tài nguyên</a></li>
+                <li><a href="#license"><i class="fas fa-certificate"></i> Giấy phép</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="intro" class="intro-section">
+            <div class="container">
+                <h2>Giới thiệu</h2>
+                <p>Website này là một tài nguyên giáo dục mở (OER) được tạo ra để hỗ trợ người học bắt đầu với HTML và CSS. Tài nguyên này bao gồm các nội dung với các loại giấy phép Creative Commons khác nhau, giúp bạn hiểu rõ về cách sử dụng và chia sẻ tài nguyên giáo dục mở.</p>
+                <div class="info-box">
+                    <strong><i class="fas fa-bullseye"></i> Mục tiêu học tập:</strong>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Hiểu cấu trúc cơ bản của HTML</li>
+                        <li><i class="fas fa-check-circle"></i> Nắm vững các thẻ HTML thông dụng</li>
+                        <li><i class="fas fa-check-circle"></i> Học cách sử dụng CSS để tạo kiểu cho trang web</li>
+                        <li><i class="fas fa-check-circle"></i> Thực hành tạo trang web đơn giản</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHẦN 1: CC BY (Chỉ yêu cầu ghi công) -->
+        <section id="part1" class="content-section cc-by">
+            <div class="container">
+                <div class="license-badge cc-by-badge">
+                    <div class="license-icon">
+                        <i class="fas fa-file-contract fa-3x"></i>
+                    </div>
+                    <div class="license-info">
+                        <h3><i class="fas fa-certificate"></i> Giấy phép: CC BY</h3>
+                        <p><strong>Attribution (Ghi công)</strong></p>
+                        <p class="license-desc">Bạn có thể tự do sử dụng, chỉnh sửa, phân phối và sử dụng thương mại, chỉ cần ghi công tác giả gốc.</p>
+                    </div>
+                </div>
+
+                <h2>Phần 1: Học HTML Cơ bản</h2>
+                
+                <article class="lesson">
+                    <h3><i class="fas fa-code"></i> 1. HTML là gì?</h3>
+                    <p>HTML (HyperText Markup Language) là ngôn ngữ đánh dấu tiêu chuẩn để tạo ra các trang web. HTML mô tả cấu trúc của một trang web và bao gồm một loạt các phần tử (elements).</p>
+                    
+                    <div class="code-example">
+                        <h4><i class="fas fa-code"></i> Ví dụ cấu trúc HTML cơ bản:</h4>
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Trang web của tôi&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Xin chào thế giới!&lt;/h1&gt;
+    &lt;p&gt;Đây là trang web đầu tiên của tôi.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-tags"></i> 2. Các thẻ HTML thông dụng</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Thẻ</th>
+                                    <th>Mô tả</th>
+                                    <th>Ví dụ</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><code>&lt;h1&gt; đến &lt;h6&gt;</code></td>
+                                    <td>Tiêu đề (heading)</td>
+                                    <td><code>&lt;h1&gt;Tiêu đề chính&lt;/h1&gt;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>&lt;p&gt;</code></td>
+                                    <td>Đoạn văn (paragraph)</td>
+                                    <td><code>&lt;p&gt;Nội dung đoạn văn&lt;/p&gt;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>&lt;a&gt;</code></td>
+                                    <td>Liên kết (link)</td>
+                                    <td><code>&lt;a href="url"&gt;Văn bản liên kết&lt;/a&gt;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>&lt;img&gt;</code></td>
+                                    <td>Hình ảnh</td>
+                                    <td><code>&lt;img src="image.jpg" alt="Mô tả"&gt;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>&lt;ul&gt; và &lt;li&gt;</code></td>
+                                    <td>Danh sách không thứ tự</td>
+                                    <td><code>&lt;ul&gt;&lt;li&gt;Mục 1&lt;/li&gt;&lt;/ul&gt;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>&lt;div&gt;</code></td>
+                                    <td>Khối chứa (container)</td>
+                                    <td><code>&lt;div&gt;Nội dung&lt;/div&gt;</code></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-cog"></i> 3. Thuộc tính HTML</h3>
+                    <p>Thuộc tính (attributes) cung cấp thông tin bổ sung về các phần tử HTML. Tất cả các phần tử HTML đều có thể có thuộc tính.</p>
+                    <ul>
+                        <li><i class="fas fa-hashtag"></i> <strong>id:</strong> Định danh duy nhất cho một phần tử</li>
+                        <li><i class="fas fa-layer-group"></i> <strong>class:</strong> Định danh một nhóm phần tử</li>
+                        <li><i class="fas fa-image"></i> <strong>src:</strong> Chỉ định URL của hình ảnh (cho thẻ &lt;img&gt;)</li>
+                        <li><i class="fas fa-link"></i> <strong>href:</strong> Chỉ định URL của liên kết (cho thẻ &lt;a&gt;)</li>
+                        <li><i class="fas fa-comment-alt"></i> <strong>alt:</strong> Văn bản thay thế cho hình ảnh</li>
+                    </ul>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-tasks"></i> 4. Bài tập thực hành</h3>
+                    <div class="exercise-box">
+                        <p><strong><i class="fas fa-clipboard-list"></i> Yêu cầu:</strong> Tạo một trang HTML đơn giản với:</p>
+                        <ol>
+                            <li><i class="fas fa-heading"></i> Một tiêu đề chính (h1)</li>
+                            <li><i class="fas fa-paragraph"></i> Hai đoạn văn (p)</li>
+                            <li><i class="fas fa-list-ul"></i> Một danh sách không thứ tự với 3 mục</li>
+                            <li><i class="fas fa-external-link-alt"></i> Một liên kết đến trang web khác</li>
+                        </ol>
+                    </div>
+                </article>
+
+                <div class="attribution-box">
+                    <h4><i class="fas fa-user-check"></i> Ghi công (Attribution):</h4>
+                    <p>Nội dung này được tạo dựa trên các tài nguyên giáo dục mở từ:</p>
+                    <ul>
+                        <li><i class="fas fa-globe"></i> MDN Web Docs (Mozilla Developer Network) - <a href="https://developer.mozilla.org/" target="_blank" rel="license">https://developer.mozilla.org/</a> - Giấy phép: CC BY-SA</li>
+                        <li><i class="fas fa-globe"></i> W3Schools - <a href="https://www.w3schools.com/" target="_blank" rel="license">https://www.w3schools.com/</a> - Giấy phép: CC BY-SA</li>
+                    </ul>
+                    <p><strong><i class="fas fa-check-double"></i> Bạn có thể tự do:</strong> Sử dụng, chỉnh sửa, phân phối, sử dụng thương mại - chỉ cần ghi công các nguồn trên.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHẦN 2: CC BY-NC-ND (Ghi công + Phi thương mại + Không chỉnh sửa) -->
+        <section id="part2" class="content-section cc-by-nc-nd">
+            <div class="container">
+                <div class="license-badge cc-by-nc-nd-badge">
+                    <div class="license-icon">
+                        <i class="fas fa-lock fa-3x"></i>
+                    </div>
+                    <div class="license-info">
+                        <h3><i class="fas fa-shield-alt"></i> Giấy phép: CC BY-NC-ND</h3>
+                        <p><strong>Attribution - NonCommercial - NoDerivatives</strong></p>
+                        <p class="license-desc">Bạn có thể chia sẻ nội dung này, nhưng không được chỉnh sửa và không được sử dụng cho mục đích thương mại. Phải ghi công tác giả gốc.</p>
+                    </div>
+                </div>
+
+                <h2>Phần 2: Học CSS Cơ bản</h2>
+
+                <article class="lesson">
+                    <h3><i class="fab fa-css3-alt"></i> 1. CSS là gì?</h3>
+                    <p>CSS (Cascading Style Sheets) là ngôn ngữ được sử dụng để mô tả cách trình bày của một tài liệu HTML. CSS mô tả cách các phần tử HTML sẽ được hiển thị trên màn hình, giấy, hoặc trong các phương tiện khác.</p>
+                    
+                    <div class="info-box">
+                        <p><strong><i class="fas fa-magic"></i> CSS giúp bạn:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-palette"></i> Định dạng màu sắc, font chữ, kích thước</li>
+                            <li><i class="fas fa-th"></i> Bố cục và vị trí các phần tử</li>
+                            <li><i class="fas fa-sparkles"></i> Tạo hiệu ứng và animation</li>
+                            <li><i class="fas fa-mobile-alt"></i> Làm cho website responsive (tương thích với nhiều thiết bị)</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-brackets-curly"></i> 2. Cú pháp CSS cơ bản</h3>
+                    <p>CSS bao gồm các bộ chọn (selectors) và các khai báo (declarations). Mỗi khai báo bao gồm một thuộc tính (property) và một giá trị (value).</p>
+                    
+                    <div class="code-example">
+                        <h4><i class="fas fa-code"></i> Cú pháp:</h4>
+                        <pre><code>selector {
+    property: value;
+    property: value;
+}</code></pre>
+                        
+                        <h4><i class="fas fa-lightbulb"></i> Ví dụ:</h4>
+                        <pre><code>h1 {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+}
+
+p {
+    color: #333333;
+    line-height: 1.6;
+    margin: 10px 0;
+}</code></pre>
+                    </div>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-tools"></i> 3. Các cách sử dụng CSS</h3>
+                    <div class="methods-list">
+                        <div class="method-item">
+                            <h4><i class="fas fa-code"></i> 1. Inline CSS</h4>
+                            <p>Sử dụng thuộc tính <code>style</code> trực tiếp trong thẻ HTML:</p>
+                            <pre><code>&lt;p style="color: red; font-size: 16px;"&gt;Văn bản đỏ&lt;/p&gt;</code></pre>
+                        </div>
+                        
+                        <div class="method-item">
+                            <h4><i class="fas fa-file-code"></i> 2. Internal CSS</h4>
+                            <p>Sử dụng thẻ <code>&lt;style&gt;</code> trong phần <code>&lt;head&gt;</code>:</p>
+                            <pre><code>&lt;head&gt;
+    &lt;style&gt;
+        p { color: blue; }
+    &lt;/style&gt;
+&lt;/head&gt;</code></pre>
+                        </div>
+                        
+                        <div class="method-item">
+                            <h4><i class="fas fa-file-alt"></i> 3. External CSS</h4>
+                            <p>Liên kết đến file CSS bên ngoài (khuyến nghị):</p>
+                            <pre><code>&lt;head&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-list"></i> 4. Các thuộc tính CSS thông dụng</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Thuộc tính</th>
+                                    <th>Mô tả</th>
+                                    <th>Ví dụ</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><code>color</code></td>
+                                    <td>Màu chữ</td>
+                                    <td><code>color: red;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>background-color</code></td>
+                                    <td>Màu nền</td>
+                                    <td><code>background-color: #f0f0f0;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>font-size</code></td>
+                                    <td>Kích thước chữ</td>
+                                    <td><code>font-size: 16px;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>margin</code></td>
+                                    <td>Khoảng cách bên ngoài</td>
+                                    <td><code>margin: 20px;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>padding</code></td>
+                                    <td>Khoảng cách bên trong</td>
+                                    <td><code>padding: 10px;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>border</code></td>
+                                    <td>Đường viền</td>
+                                    <td><code>border: 1px solid black;</code></td>
+                                </tr>
+                                <tr>
+                                    <td><code>text-align</code></td>
+                                    <td>Căn lề văn bản</td>
+                                    <td><code>text-align: center;</code></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <article class="lesson">
+                    <h3><i class="fas fa-cube"></i> 5. Box Model trong CSS</h3>
+                    <p>Mỗi phần tử HTML được coi như một "hộp" (box) với các thành phần:</p>
+                    <div class="box-model-diagram">
+                        <div class="box-model-item">
+                            <i class="fas fa-file-alt"></i> <strong>Content (Nội dung):</strong> Nội dung thực tế của phần tử
+                        </div>
+                        <div class="box-model-item">
+                            <i class="fas fa-square"></i> <strong>Padding (Đệm):</strong> Khoảng trống bên trong, xung quanh nội dung
+                        </div>
+                        <div class="box-model-item">
+                            <i class="fas fa-border-all"></i> <strong>Border (Viền):</strong> Đường viền bao quanh padding
+                        </div>
+                        <div class="box-model-item">
+                            <i class="fas fa-expand-arrows-alt"></i> <strong>Margin (Lề):</strong> Khoảng trống bên ngoài, xung quanh border
+                        </div>
+                    </div>
+                </article>
+
+                <div class="attribution-box">
+                    <h4><i class="fas fa-user-check"></i> Ghi công (Attribution):</h4>
+                    <p>Nội dung này được tạo dựa trên các tài nguyên giáo dục mở từ:</p>
+                    <ul>
+                        <li><i class="fas fa-globe"></i> MDN Web Docs - CSS Tutorials - <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="license">https://developer.mozilla.org/en-US/docs/Web/CSS</a> - Giấy phép: CC BY-SA</li>
+                        <li><i class="fas fa-globe"></i> CSS-Tricks - <a href="https://css-tricks.com/" target="_blank" rel="license">https://css-tricks.com/</a> - Giấy phép: CC BY-NC-SA</li>
+                    </ul>
+                    <p><strong><i class="fas fa-exclamation-triangle"></i> Lưu ý quan trọng:</strong></p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Bạn có thể <strong>chia sẻ</strong> nội dung này</li>
+                        <li><i class="fas fa-check-circle"></i> Bạn <strong>phải ghi công</strong> các nguồn trên</li>
+                        <li><i class="fas fa-times-circle"></i> Bạn <strong>KHÔNG được chỉnh sửa</strong> nội dung này</li>
+                        <li><i class="fas fa-times-circle"></i> Bạn <strong>KHÔNG được sử dụng</strong> cho mục đích thương mại</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nguồn tài nguyên -->
+        <section id="resources" class="resources-section">
+            <div class="container">
+                <h2><i class="fas fa-folder-open"></i> Nguồn tài nguyên OER được sử dụng</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon"><i class="fab fa-firefox fa-2x"></i></div>
+                        <h3>MDN Web Docs</h3>
+                        <p><strong><i class="fas fa-certificate"></i> Giấy phép:</strong> CC BY-SA 2.5</p>
+                        <p><strong><i class="fas fa-info-circle"></i> Mô tả:</strong> Tài liệu toàn diện về web development</p>
+                        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener" class="ant-btn ant-btn-primary"><i class="fas fa-external-link-alt"></i> Truy cập</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon"><i class="fas fa-school fa-2x"></i></div>
+                        <h3>W3Schools</h3>
+                        <p><strong><i class="fas fa-certificate"></i> Giấy phép:</strong> CC BY-SA 4.0</p>
+                        <p><strong><i class="fas fa-info-circle"></i> Mô tả:</strong> Hướng dẫn và ví dụ về HTML, CSS, JavaScript</p>
+                        <a href="https://www.w3schools.com/" target="_blank" rel="noopener" class="ant-btn ant-btn-primary"><i class="fas fa-external-link-alt"></i> Truy cập</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon"><i class="fab fa-css3-alt fa-2x"></i></div>
+                        <h3>CSS-Tricks</h3>
+                        <p><strong><i class="fas fa-certificate"></i> Giấy phép:</strong> CC BY-NC-SA 4.0</p>
+                        <p><strong><i class="fas fa-info-circle"></i> Mô tả:</strong> Tips, tricks và hướng dẫn về CSS</p>
+                        <a href="https://css-tricks.com/" target="_blank" rel="noopener" class="ant-btn ant-btn-primary"><i class="fas fa-external-link-alt"></i> Truy cập</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thông tin giấy phép -->
+        <section id="license" class="license-section">
+            <div class="container">
+                <h2><i class="fas fa-file-contract"></i> Thông tin về giấy phép</h2>
+                <div class="license-info-container">
+                    <div class="license-detail">
+                        <h3>Phần 1: CC BY (Attribution)</h3>
+                        <p><strong><i class="fas fa-check-double"></i> Bạn có thể:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Chia sẻ - sao chép và phân phối lại tài liệu</li>
+                            <li><i class="fas fa-check"></i> Chỉnh sửa - pha trộn, chuyển đổi và xây dựng dựa trên tài liệu</li>
+                            <li><i class="fas fa-check"></i> Sử dụng cho bất kỳ mục đích nào, kể cả thương mại</li>
+                        </ul>
+                        <p><strong><i class="fas fa-info-circle"></i> Với điều kiện:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-user-tag"></i> Ghi công - Bạn phải ghi công tác giả gốc</li>
+                        </ul>
+                        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license" class="ant-btn ant-btn-link"><i class="fas fa-external-link-alt"></i> Tìm hiểu thêm về CC BY</a>
+                    </div>
+                    
+                    <div class="license-detail">
+                        <h3>Phần 2: CC BY-NC-ND (Attribution - NonCommercial - NoDerivatives)</h3>
+                        <p><strong><i class="fas fa-check-double"></i> Bạn có thể:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Chia sẻ - sao chép và phân phối lại tài liệu</li>
+                        </ul>
+                        <p><strong><i class="fas fa-info-circle"></i> Với điều kiện:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-user-tag"></i> Ghi công - Bạn phải ghi công tác giả gốc</li>
+                            <li><i class="fas fa-ban"></i> Phi thương mại - Bạn không thể sử dụng cho mục đích thương mại</li>
+                            <li><i class="fas fa-ban"></i> Không chỉnh sửa - Bạn không thể chỉnh sửa hoặc tạo tác phẩm phái sinh</li>
+                        </ul>
+                        <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="license" class="ant-btn ant-btn-link"><i class="fas fa-external-link-alt"></i> Tìm hiểu thêm về CC BY-NC-ND</a>
+                    </div>
+                </div>
+                
+                <div class="final-note">
+                    <h3><i class="fas fa-lightbulb"></i> Lưu ý quan trọng</h3>
+                    <p><i class="fas fa-info-circle"></i> Tất cả các nguồn tài nguyên được sử dụng trong website này đều có giấy phép mở và được sử dụng đúng phạm vi của giấy phép. Khi sử dụng lại nội dung từ website này, bạn cần tuân thủ các điều kiện của giấy phép tương ứng cho từng phần.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><i class="fas fa-copyright"></i> 2024 Tài nguyên OER: Học HTML và CSS Cơ bản</p>
+            <p><i class="fas fa-graduation-cap"></i> Website này được tạo ra cho mục đích giáo dục và tuân thủ các giấy phép Creative Commons.</p>
+            <p class="footer-links">
+                <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license"><i class="fas fa-certificate"></i> CC BY 4.0</a> | 
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="license"><i class="fas fa-shield-alt"></i> CC BY-NC-ND 4.0</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
+
